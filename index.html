@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Karanlık Koridor — Ücretsiz Korku Nişancı Oyunu | Tarayıcı, Telefon, Windows</title>
+<meta name="description" content="Karanlık Koridor: 20 bölüm, tek koridor, en sonda o bekliyor. Tarayıcıda hemen oyna, telefona uygulama olarak kur veya Windows için indir. Ücretsiz.">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" type="image/png" href="img/ikon.png">
+<link rel="canonical" href="https://mrsenyor2123.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Karanlık Koridor — Ücretsiz Korku Nişancı Oyunu">
+<meta property="og:description" content="20 bölüm, tek koridor, en sonda o bekliyor. Tarayıcıda, telefonda ve bilgisayarda oyna.">
+<meta property="og:image" content="https://mrsenyor2123.github.io/img/kapak.png">
+<meta property="og:url" content="https://mrsenyor2123.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Karanlık Koridor","alternateName":"Dark Corridor","url":"https://mrsenyor2123.github.io/","image":"https://mrsenyor2123.github.io/img/kapak.png","description":"Korku temalı, tepeden bakışlı nişancı oyunu. 20 bölüm, tek koridor, dükkânlar, silahlar ve son canavar.","genre":["Horror","Shooter","Action"],"gamePlatform":["Web browser","Android","iOS","Windows"],"applicationCategory":"Game","operatingSystem":"Any","inLanguage":["tr","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"mrsenyor2123"}}</script>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#07080a;color:#cfd2d6;font:15px/1.6 "Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:inherit}
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:80px 20px 60px;overflow:hidden;
+ background:linear-gradient(180deg,rgba(7,8,10,.35) 0%,rgba(7,8,10,.75) 60%,#07080a 100%),url(img/tr_3_savas.jpg) center/cover no-repeat}
+.hero:before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:repeating-linear-gradient(45deg,#c9a227 0 12px,#111 12px 24px);opacity:.9}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 0,rgba(0,0,0,.65) 75%);pointer-events:none}
+.in{position:relative;z-index:1;max-width:880px}
+h1{margin:0;font-size:clamp(44px,9vw,96px);line-height:.95;letter-spacing:.08em;font-weight:900;color:#ece6d8;text-shadow:0 0 40px rgba(255,60,30,.35),0 4px 0 #000}
+h1 span{display:block;color:#c0281e}
+.tag{margin:18px 0 34px;color:#8f959d;letter-spacing:.35em;text-transform:uppercase;font-size:13px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.b{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:4px;text-decoration:none;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:14px;border:1px solid #3d4148;background:linear-gradient(#2a2d33,#1b1d21);color:#eee;transition:transform .12s,border-color .12s,background .12s}
+.b:hover{transform:translateY(-2px);border-color:#b0352a}
+.b.main{background:linear-gradient(#a8261c,#5c120d);border-color:#d0463a;box-shadow:0 10px 30px rgba(192,40,30,.35)}
+.b.gold{background:linear-gradient(#4e3d0e,#2a2007);border-color:#c9a227;color:#ffe39a}
+.b small{font-weight:600;letter-spacing:.04em;text-transform:none;opacity:.7}
+.note{margin-top:18px;font-size:13px;color:#7d838b}
+section{max-width:1100px;margin:0 auto;padding:70px 20px}
+h2{font-size:24px;letter-spacing:.2em;text-transform:uppercase;color:#eee;margin:0 0 26px;border-left:4px solid #c0281e;padding-left:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:linear-gradient(#17191d,#101114);border:1px solid #26292e;border-radius:4px;padding:20px}
+.card b{display:block;color:#eee;font-size:16px;margin-bottom:6px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+.shots img{width:100%;display:block;border:1px solid #26292e;border-radius:3px;box-shadow:0 14px 40px rgba(0,0,0,.6)}
+.plat{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.plat .card{display:flex;flex-direction:column;gap:10px}
+.plat .card .b{align-self:flex-start;margin-top:auto;padding:11px 18px;font-size:12px}
+kbd{display:inline-block;min-width:26px;padding:2px 7px;border:1px solid #5a5d63;border-bottom-width:3px;border-radius:4px;background:linear-gradient(#2c2e33,#1b1c1f);color:#eee;font:700 11px Consolas,monospace;text-align:center}
+footer{border-top:1px solid #1d2024;text-align:center;padding:30px 20px 40px;color:#5f646b;font-size:13px}
+.lang{position:fixed;top:14px;right:14px;z-index:5;background:rgba(10,11,13,.8);border:1px solid #33363c;color:#ddd;padding:7px 12px;border-radius:3px;font:700 12px "Segoe UI",Arial;letter-spacing:.1em;cursor:pointer}
+[data-en]{}
+</style>
+</head>
+<body>
+<button class="lang" id="lang">EN</button>
+<header class="hero"><div class="in">
+ <h1>KARANLIK<span>KORİDOR</span></h1>
+ <div class="tag" data-en="20 levels · one corridor · it waits at the very end">20 bölüm · tek koridor · en sonda o bekliyor</div>
+ <div class="cta">
+  <a class="b main" href="karanlik-koridor/" data-en="▶ Play now">▶ Hemen oyna</a>
+  <a class="b" href="https://mrsenyor2123.itch.io/karanlik-koridor" data-en="⬇ Download for Windows">⬇ Windows için indir</a>
+  <a class="b gold" href="https://mrsenyor2123.itch.io/karanlik-koridor-premium" data-en="★ Premium pack">★ Premium paket</a>
+ </div>
+ <div class="note" data-en="Free · no sign-up · works on phone, tablet and computer">Ücretsiz · üyelik yok · telefonda, tablette ve bilgisayarda çalışır</div>
+</div></header>
+
+<section>
+ <h2 data-en="The game">Oyun</h2>
+ <div class="grid">
+  <div class="card"><b data-en="20 levels, one corridor">20 bölüm, tek koridor</b><span data-en="Clear every monster in a level to reach the next shop. The deeper you go, the darker it gets.">Her bölümdeki tüm canavarları temizle, sonraki dükkâna ulaş. İlerledikçe koridor daha da kararır.</span></div>
+  <div class="card"><b data-en="Weapons, ammo and gear">Silahlar, mermiler, ekipman</b><span data-en="Pistols to miniguns, piercing and explosive rounds, shields, a rocket pack and speed injections.">Tabancadan minigun'a; delici ve patlayıcı mermi, kalkan, roket sırt çantası ve hız enjeksiyonu.</span></div>
+  <div class="card"><b data-en="The last monster">Son canavar</b><span data-en="At the end of the corridor it waits — with ten costumes and an assistant that keeps raising it.">Koridorun sonunda seni bekliyor: on kostüm ve onu tekrar tekrar ayağa kaldıran bir asistan.</span></div>
+  <div class="card"><b data-en="Saves automatically">Otomatik kayıt</b><span data-en="Every shop is a checkpoint. Your progress stays on your device.">Her dükkân bir kayıt noktası. İlerlemen cihazında saklanır.</span></div>
+ </div>
+</section>
+
+<section>
+ <h2 data-en="Screenshots">Ekran görüntüleri</h2>
+ <div class="shots">
+  <img src="img/tr_3_savas.jpg" alt="Karanlık Koridor oynanış" loading="lazy">
+  <img src="img/tr_4_dukkan.jpg" alt="Dükkân ekranı" loading="lazy">
+  <img src="img/tr_5_harita.jpg" alt="Harita" loading="lazy">
+  <img src="img/tr_mobil_3_savas.jpg" alt="Telefonda dokunmatik kontroller" loading="lazy">
+ </div>
+</section>
+
+<section>
+ <h2 data-en="Play anywhere">Her yerde oyna</h2>
+ <div class="plat">
+  <div class="card"><b data-en="Browser">Tarayıcı</b><span data-en="Chrome, Edge, Firefox, Safari, Opera. Nothing to install.">Chrome, Edge, Firefox, Safari, Opera. Hiçbir şey kurmadan.</span><a class="b" href="karanlik-koridor/" data-en="Play">Oyna</a></div>
+  <div class="card"><b data-en="Android phone / tablet">Android telefon / tablet</b><span data-en="Open the game in Chrome, then tap “Install as app” in the menu. It works offline too.">Oyunu Chrome'da aç, menüdeki “Uygulama olarak yükle”ye dokun. İnternetsiz de çalışır.</span><a class="b" href="karanlik-koridor/" data-en="Open">Aç</a></div>
+  <div class="card"><b>iPhone / iPad</b><span data-en="Open the game in Safari, tap Share ⬆ and choose “Add to Home Screen”.">Oyunu Safari'de aç, Paylaş ⬆ → “Ana Ekrana Ekle”yi seç.</span><a class="b" href="karanlik-koridor/" data-en="Open">Aç</a></div>
+  <div class="card"><b>Windows</b><span data-en="Installer or portable .exe. If SmartScreen warns: “More info” → “Run anyway”.">Kurulum dosyası veya taşınabilir .exe. SmartScreen uyarırsa: “Ek bilgi” → “Yine de çalıştır”.</span><a class="b" href="https://mrsenyor2123.itch.io/karanlik-koridor" data-en="Download">İndir</a></div>
+ </div>
+</section>
+
+<section>
+ <h2 data-en="Controls">Kontroller</h2>
+ <div class="grid">
+  <div class="card"><b data-en="Keyboard &amp; mouse">Klavye ve fare</b><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <span data-en="move">hareket</span> · <kbd data-en="MOUSE">FARE</kbd> <span data-en="aim / fire">nişan / ateş</span> · <kbd>SPACE</kbd> <span data-en="jump">zıpla</span> · <kbd>1</kbd> <kbd>2</kbd> <span data-en="weapon">silah</span> · <kbd>R</kbd> <span data-en="reload">şarjör</span> · <kbd>E</kbd> <span data-en="shop">dükkân</span> · <kbd>M</kbd> <span data-en="map">harita</span></div>
+  <div class="card"><b data-en="Touch screen">Dokunmatik ekran</b><span data-en="Left side: move joystick. Right side: aim — push it further to fire. Buttons for jump, reload, weapon, ammo, shop and map. Size and sensitivity are adjustable in Settings.">Sol taraf: hareket joystick'i. Sağ taraf: nişan — biraz daha itince ateş eder. Zıpla, şarjör, silah, mermi, dükkân ve harita düğmeleri. Boyut ve hassasiyet Ayarlar'dan değişir.</span></div>
+ </div>
+</section>
+
+<footer>© 2026 mrsenyor2123 · Karanlık Koridor · <a href="https://mrsenyor2123.itch.io/karanlik-koridor">itch.io</a></footer>
+<script>
+// Türkçe/İngilizce: tarayıcı diline göre başla, düğmeyle değiştir
+const els=[...document.querySelectorAll('[data-en]')];els.forEach(e=>e.dataset.tr=e.innerHTML);
+function setLang(l){document.documentElement.lang=l;els.forEach(e=>e.innerHTML=l==='en'?e.dataset.en:e.dataset.tr);document.getElementById('lang').textContent=l==='en'?'TR':'EN';
+ document.title=l==='en'?'Dark Corridor — Free Horror Shooter | Browser, Phone, Windows':'Karanlık Koridor — Ücretsiz Korku Nişancı Oyunu | Tarayıcı, Telefon, Windows';localStorage.setItem('site_lang',l)}
+let L=localStorage.getItem('site_lang')||(/^tr/i.test(navigator.language)?'tr':'en');setLang(L);
+document.getElementById('lang').onclick=()=>setLang(L=L==='en'?'tr':'en');
+</script>
+</body>
+</html>
